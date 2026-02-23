@@ -44,7 +44,7 @@ In practice, the codebase also supports input_boolean entities (turn on/off), bu
 * Supporting every HA domain; only the device types in User Stories/PBIs. 
 * Changing the registry file format beyond new entity types and examples. 
 
-### Proposed Design:
+## Proposed Design:
 
 3.1 Current Architecture (from codebase)
 
